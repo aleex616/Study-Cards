@@ -27,3 +27,5 @@ non le completi tutte.
 ```bash
 git clone https://github.com/aleex616/study-cards.git
 cd study-cards
+```
+- inserisci poi la tua API key nel file config.properties e infine fai partire il main.
